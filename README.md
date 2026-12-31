@@ -618,3 +618,4 @@ Machine Learning / Data Analytics Project
 Supervised Machine Learning
 Regression
 House Price Prediction
+Video Link : https://drive.google.com/file/d/1D_qQ5Rkzsv69y8mQWEem8bJws_Hcb29y/view?usp=sharing
